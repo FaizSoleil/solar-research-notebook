@@ -16,3 +16,6 @@ nbdime config-git --enable         # agar diff dan merge bisa dibaca
 ```
 
 Untuk menjalankan *Notebook Python*-nya: `jupyter lab`.
+
+Untuk aktivasi *virtual environment* (agar bisa menjalankan `jupyter lab` dll.): `.venv\Scripts\activate`.
+Untuk de-aktivasi (menghilangkan `(.venv)` dari terminal): `deactivate`.
